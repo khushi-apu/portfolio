@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tabassum Khushi | Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Animation -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+</head>
+
+<body class="relative bg-black text-white overflow-x-hidden">
+
+<!-- 🌈 Glow Background -->
+<div class="absolute top-0 left-0 w-full h-full -z-10">
+  <div class="absolute w-[400px] h-[400px] bg-purple-600 blur-[150px] opacity-30 top-[-100px] left-[-100px]"></div>
+  <div class="absolute w-[400px] h-[400px] bg-blue-600 blur-[150px] opacity-30 bottom-[-100px] right-[-100px]"></div>
+</div>
+
+<!-- Navbar -->
+<header class="flex justify-between items-center px-8 py-4 border-b border-gray-800 backdrop-blur-md bg-white/5">
+  <h1 class="text-xl font-bold text-blue-400">Tabassum Sultana <br> Khushi</h1>
+
+  <nav class="space-x-6 hidden md:block">
+    <a href="index.html" class="hover:text-blue-400 transition">Home</a>
+    <a href="about.html" class="hover:text-blue-400 transition">About</a>
+    <a href="services.html" class="hover:text-blue-400 transition">Services</a>
+    <a href="contact.html" class="hover:text-blue-400 transition">Contact</a>
+    <a href="Portfolio-Page.html" class="hover:text-blue-400 transition">Portfolio-Page</a>
+  </nav>
+
+  <a href="contact.html"
+     class="border border-blue-500 px-4 py-2 rounded-lg hover:bg-blue-600 transition">
+     Hire Me
+  </a>
+</header>
+
+<!-- Hero Section -->
+
+<!-- Page Title -->
+<section class="text-center py-20 border-b border-gray-800 bg-gradient-to-b from-black to-gray-900">
+  <h1 class="text-6xl font-bold text-blue-400">My Portfolio</h1>
+  <p class="text-gray-400 mt-4 text-lg">Personal Profile & Career Information</p>
+</section>
+
+<!-- Personal Info -->
+<section class="py-16 px-6 max-w-5xl mx-auto">
+  <h2 class="text-3xl font-bold mb-6 text-blue-400">Personal Information</h2>
+
+  <div class="bg-gray-900 p-8 rounded-2xl border border-gray-700 hover:scale-[1.02] transition">
+    <p class="mb-2"><span class="text-gray-400">Name:</span> Tabassum Sultana <br> Khushi</p>
+    <p class="mb-2"><span class="text-gray-400">Location:</span> Mohammadpur,Dhaka</p>
+    <p class="mb-2"><span class="text-gray-400">Profession:</span> Full Stack Developer</p>
+    <p><span class="text-gray-400">Email:</span> Tabassum@example.com</p>
+  </div>
+</section>
+
+<!-- Education -->
+<section class="py-16 px-6 max-w-5xl mx-auto">
+  <h2 class="text-3xl font-bold mb-6 text-blue-400">Education</h2>
+
+  <div class="space-y-4">
+    <div class="bg-gray-900 p-6 rounded-xl border border-gray-700 hover:bg-gray-800 transition">
+      🎓 Mohammadpur Girls High School, Dhaka ,Bangladesh
+    </div>
+
+    <div class="bg-gray-900 p-6 rounded-xl border border-gray-700 hover:bg-gray-800 transition">
+      🎓 CSE, Dhaka Mohila Polytechnic Institute, Dhaka, Bangladesh
+    </div>
+  </div>
+</section>
+
+<!-- Skills (Dynamic Progress Style) -->
+<section class="py-16 px-6 max-w-5xl mx-auto">
+  <h2 class="text-3xl font-bold mb-6 text-blue-400">Special Skills</h2>
+
+  <div class="space-y-4">
+
+    <div>
+      <p>HTML</p>
+      <div class="w-full bg-gray-700 rounded-full h-2">
+        <div class="bg-blue-500 h-2 rounded-full w-[95%]"></div>
+      </div>
+    </div>
+
+    <div>
+      <p>JavaScript</p>
+      <div class="w-full bg-gray-700 rounded-full h-2">
+        <div class="bg-blue-500 h-2 rounded-full w-[90%]"></div>
+      </div>
+    </div>
+
+    <div>
+      <p>React</p>
+      <div class="w-full bg-gray-700 rounded-full h-2">
+        <div class="bg-blue-500 h-2 rounded-full w-[85%]"></div>
+      </div>
+    </div>
+
+    <div>
+      <p>Node.js</p>
+      <div class="w-full bg-gray-700 rounded-full h-2">
+        <div class="bg-blue-500 h-2 rounded-full w-[80%]"></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Certification Modal -->
+<section class="py-16 px-6 max-w-5xl mx-auto text-center">
+  <h2 class="text-3xl font-bold mb-6 text-blue-400">Training Certification</h2>
+
+  <button onclick="openModal()"
+    class="bg-gradient-to-r from-green-600 to-blue-600 px-8 py-3 rounded-xl hover:scale-105 transition">
+    View Certificate
+  </button>
+</section>
+
+<div id="modal"
+  class="hidden fixed inset-0 bg-black/80 flex items-center justify-center">
+
+  <div class="bg-gray-900 p-8 rounded-2xl border border-gray-700 w-96 text-center">
+
+    <h3 class="text-2xl font-bold mb-4 text-blue-400">Certificate</h3>
+
+    <p class="text-gray-300 mb-6">
+      Full Stack Web Development Training Completed 🎓
+    </p>
+
+    <button onclick="closeModal()"
+      class="bg-red-600 px-5 py-2 rounded-lg hover:bg-red-500">
+      Close
+    </button>
+
+  </div>
+</div>
+
+<!-- Experience -->
+<section class="py-16 px-6 max-w-5xl mx-auto">
+  <h2 class="text-3xl font-bold mb-6 text-blue-400">Working Experience</h2>
+
+  <div class="space-y-4">
+
+    <div class="bg-gray-900 p-6 rounded-xl border border-gray-700 hover:scale-[1.02] transition">
+      💼 Network Administrative,Dhaka Bangladesh
+    </div>
+
+    <div class="bg-gray-900 p-6 rounded-xl border border-gray-700 hover:scale-[1.02] transition">
+      💼 Freelance Full Stack Developer (2+ Years)
+    </div>
+
+    <div class="bg-gray-900 p-6 rounded-xl border border-gray-700 hover:scale-[1.02] transition">
+      💼 Web Project Developer (React + Node.js)
+    </div>
+
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="text-center py-6 border-t border-gray-800 text-gray-400">
+ 
+  <div class=" text-center ">
+  <p id="datetime" class="text-gray-700 font-medium"></p>
+</div>
+ © 2026 Tabasum Khushi. All rights reserved.
+</footer>
+<!-- Scripts -->
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 1000,
+    once: true
+  });
+</script>
+
+<!-- JS -->
+  <script src="js/script.js"></script>
+
+</body>
+</html>
